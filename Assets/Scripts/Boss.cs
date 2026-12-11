@@ -7,15 +7,21 @@ using TMPro;
 
 public class Boss : MonoBehaviour
 {
+    [Header("Internal Variables")]
     private int currentHealth;
+    // el número 2 es porque es la 2º posición, que coincide con el spawn de la derecha del todo (8,0,0)
     private int actualLocation = 2;
     private Vector3[] movementPoints = new Vector3[4];
-    private Vector3 firePoint;
     private int rotation = 0;
-    [SerializeField] private int maxHealth = 300;
+    [Header("GameManagerInstance")]
     private GameManager gameManager;
-    [SerializeField] private GameObject attackPrefab;
+    
+    [Header("Modificable Variables")]
+    [SerializeField] private int maxHealth;
     [SerializeField] private float timeBeforeTeleport;
+
+    [Header("Prefabs and Visual Effects")]
+    [SerializeField] private GameObject attackPrefab;
     [SerializeField] private GameObject explosionEffect;
     [SerializeField] private GameObject portalEffect;
     [SerializeField] private GameObject warningEffect;

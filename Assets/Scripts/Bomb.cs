@@ -3,9 +3,12 @@ using UnityEngine.InputSystem;
 
 public class Bomb : MonoBehaviour
 {
+    [Header("InternalVariables")]
     public Vector2 startSpeed = Vector2.up;
     public float accelerationRate = 0.01f;
     public Vector2 accelerationVector;
+    
+    [Header("VisualEffects")]
     [SerializeField] private GameObject explosionEffect;
     Rigidbody2D rb2D;
     private void Awake()

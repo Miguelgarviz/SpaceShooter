@@ -9,6 +9,7 @@ using UnityEngine.UI;
 
 public class PlayerShip : MonoBehaviour
 {
+    [Header("Internal Variables")]
     private float reloadTime = 0.25f;
     private float safeTime = 2f;
     private bool isSafe = false;
@@ -18,32 +19,43 @@ public class PlayerShip : MonoBehaviour
     private int bombs = 0;
     private int shootUpgradeLvL = 1;
     private bool upgradeChosen = false;
-    private GameManager GM;
 
+    [Header("GameManager Instance")]
+    private GameManager GM;
     [SerializeField] private GameObject gameManager;
+    
+    [Header("Texts")]
     [SerializeField] private TextMeshProUGUI lifesText;
     [SerializeField] private TextMeshProUGUI scoreText;
     [SerializeField] private TextMeshProUGUI bombsText;
     
+    [Header("Buttons")]
     [SerializeField] private Button bombButton;
     [SerializeField] private Button livesButton;
     [SerializeField] private Button upgradeShootButton;
     [SerializeField] private Button nextLvLButton;
 
+    [Header("Ammunition Prefabs")]
     [SerializeField] float bulletSpeed = 10f;
     [SerializeField] GameObject bulletPrefab;
     [SerializeField] GameObject bombPrefab;
 
+    [Header("Transforms")]
     [SerializeField] Transform bulletSpawnPointCenter;
     [SerializeField] Transform bulletSpawnPointLeft;
     [SerializeField] Transform bulletSpawnPointRight;
+    [SerializeField] Transform SpawnPoint;
+
+    [Header("Other Prefabs")]
     [SerializeField] GameObject enemyPrefab;
+    [SerializeField] GameObject PlayerSpaceShip;
+
+    [Header("Actions")]
     [SerializeField] InputActionReference moveAction;
     [SerializeField] InputActionReference shotAction;
     [SerializeField] InputActionReference bombAction;
-    [SerializeField] GameObject PlayerSpaceShip;
-    [SerializeField] Transform SpawnPoint;
 
+    [Header("Visual Effect")]
     [SerializeField] private GameObject explosionEffect;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created

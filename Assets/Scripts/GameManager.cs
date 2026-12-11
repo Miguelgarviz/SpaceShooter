@@ -8,8 +8,8 @@ using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
+    [Header("Internal Variables")]
     private int score = 0;
-    private int enemyCount = 0;
     private int level = 1;
     private bool isGameOver = false;
     private bool lvlCompleted = false;
@@ -17,6 +17,7 @@ public class GameManager : MonoBehaviour
     private bool bossSpawned = false;
     private LayerMask enemyLayer;
     
+    [Header("Visual Elements")]
     private GameObject spaceStation;
     [SerializeField] private Image bossWarningText;
     [SerializeField] private TextMeshProUGUI instructionText;
@@ -26,6 +27,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI defeatTitle;
     [SerializeField] private GameObject warningSignal;
 
+    [Header("Prefabs")]
     [SerializeField] private GameObject enemyPrefab;
     [SerializeField] private GameObject secondEnemyPrefab;
     [SerializeField] private GameObject bossPrefab;
@@ -34,6 +36,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Transform[] spawnSecondPoints;
     
 
+    [Header("Buttons and Interactuable Elements")]
     [SerializeField] private Button bombButton;
     [SerializeField] private Button livesButton;
     [SerializeField] private Button upgradeShootButton;
@@ -41,7 +44,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI healthBarValue;
     [SerializeField] private Button nextLvLButton;
 
-    
+    [Header("Animated and Sound Effects")]
     [SerializeField] private GameObject explosionEffect;
     [SerializeField] private AudioClip victorySoundEffect;
     [SerializeField] private AudioClip defeatSoundEffect;
@@ -155,7 +158,6 @@ public class GameManager : MonoBehaviour
         if (!occupied)
         {
             Instantiate(enemyPrefab, spawnPosition, rotation);
-            enemyCount++;
         }
     }
 
@@ -230,7 +232,6 @@ public class GameManager : MonoBehaviour
     {
         score += points;
         scoreText.text = "Score: " + score;
-        enemyCount--;
     }
 
     public void UpdateBossHealthBar(int damage)

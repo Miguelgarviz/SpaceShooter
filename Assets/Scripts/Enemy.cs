@@ -7,13 +7,19 @@ using Unity.VisualScripting;
 
 public class Enemy : MonoBehaviour
 {
+    [Header("Internal Variables")]
     public Vector2 startSpeed = Vector2.up;
     private Vector3 shipPosition;
-    [SerializeField] private GameManager gameManager;
+
+    [Header("GameManager Instance")]
+    private GameManager gameManager;
+
+    [Header("Modificable Variables")]
     [SerializeField] private int scoreValue;
-    [SerializeField] private string type;
     [SerializeField] private float fireRate;
     [SerializeField] private bool canShoot;
+
+    [Header("Prefabs")]
     [SerializeField] private GameObject bulletPrefab;
     [SerializeField] private GameObject explosionEffect;
     private Rigidbody2D rb2D;
