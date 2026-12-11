@@ -1,0 +1,1630 @@
+fileFormatVersion: 2
+guid: a0cc841a77a4e1443a55307e215aee0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6565113705101293931
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_0
+  - first:
+      213: 328643047838594032
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_1
+  - first:
+      213: 1391157435947199917
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_2
+  - first:
+      213: -2135315649523258362
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_3
+  - first:
+      213: -2778900813119144983
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_4
+  - first:
+      213: 4444626086625660470
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_5
+  - first:
+      213: 1233181583334029525
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_6
+  - first:
+      213: -916955956773833901
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_7
+  - first:
+      213: -4398067711423523727
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_8
+  - first:
+      213: 4304866916243303093
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_9
+  - first:
+      213: 91941981447553137
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_10
+  - first:
+      213: 2285039922380905692
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_11
+  - first:
+      213: 8811982895797553958
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_12
+  - first:
+      213: 639467372310931322
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_13
+  - first:
+      213: -2120498878678234985
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_14
+  - first:
+      213: 6660329443087798614
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_15
+  - first:
+      213: 8741153446318295514
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_16
+  - first:
+      213: 1778756295660544892
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_17
+  - first:
+      213: 6493781955781791189
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_18
+  - first:
+      213: -5500602056828893619
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_19
+  - first:
+      213: -4999092623353517318
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_20
+  - first:
+      213: -2258977978099379446
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_21
+  - first:
+      213: 1682140742482963889
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_22
+  - first:
+      213: 5494735962238243027
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_23
+  - first:
+      213: 6169102455345868965
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_24
+  - first:
+      213: -6849452688253456817
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_25
+  - first:
+      213: -3263857374710190881
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_26
+  - first:
+      213: 6269602820210619423
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_27
+  - first:
+      213: 6083108440023388897
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_28
+  - first:
+      213: -1172796086892651806
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_29
+  - first:
+      213: 7793718519634577
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_30
+  - first:
+      213: -527170656945628627
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_31
+  - first:
+      213: 2929375429682630311
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_32
+  - first:
+      213: -8443581396172986030
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_33
+  - first:
+      213: -4451397429528192764
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_34
+  - first:
+      213: 6582373891213463650
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_35
+  - first:
+      213: 8854924368281105990
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_36
+  - first:
+      213: -708503637859841217
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_37
+  - first:
+      213: -2974854607506708148
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_38
+  - first:
+      213: 7169841249072886120
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_39
+  - first:
+      213: 4650747896076325507
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_40
+  - first:
+      213: 8600512261391354605
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_41
+  - first:
+      213: -454696896719860978
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_42
+  - first:
+      213: -5398785731580075403
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_43
+  - first:
+      213: -2200151564677284562
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_44
+  - first:
+      213: 3402543790894250370
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_45
+  - first:
+      213: 9177716770642732270
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_46
+  - first:
+      213: -718618333760262327
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_47
+  - first:
+      213: 4786651781646431458
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_48
+  - first:
+      213: -5712912116999152359
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_49
+  - first:
+      213: -1437338961488918186
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_50
+  - first:
+      213: 56075995971490527
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_51
+  - first:
+      213: -8941814973174153030
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_52
+  - first:
+      213: 8591735482217847554
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_53
+  - first:
+      213: 510099961771554326
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_54
+  - first:
+      213: -171930939515483476
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_55
+  - first:
+      213: 6109924727961148284
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_56
+  - first:
+      213: -3735224813388366233
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_57
+  - first:
+      213: -584330161444849468
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_58
+  - first:
+      213: 3308338258674298984
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_59
+  - first:
+      213: 5209075305144450580
+    second: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerBullet3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 140
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b697c9e9128fb1b50800000000000000
+      internalID: 6565113705101293931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullet4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 133
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3325c5c139f8400800000000000000
+      internalID: 328643047838594032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 139
+        width: 66
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb3df70f6c5f69d0800000000000000
+      internalID: -2778900813119144983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_5
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 140
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ec1cc80eb7ead30800000000000000
+      internalID: 4444626086625660470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_6
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 159
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8bd2acd142d1110800000000000000
+      internalID: 1233181583334029525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_7
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 161
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35331d16a615643f0800000000000000
+      internalID: -916955956773833901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullet1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 145
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1745c7ae7bce6f2c0800000000000000
+      internalID: -4398067711423523727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerBullet2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 143
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba6304f6a5fdbb30800000000000000
+      internalID: 4304866916243303093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_10
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 145
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1708028beb4a64100800000000000000
+      internalID: 91941981447553137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_13
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 133
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ab04ef28dfd800800000000000000
+      internalID: 639467372310931322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 110
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79805c531897292e0800000000000000
+      internalID: -2120498878678234985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_15
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 110
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651d25e275e3e6c50800000000000000
+      internalID: 6660329443087798614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_16
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 111
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9cbfe2fb0de4970800000000000000
+      internalID: 8741153446318295514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_17
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 110
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7326d83d696fa810800000000000000
+      internalID: 1778756295660544892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 111
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd0733884c8e1a50800000000000000
+      internalID: 6493781955781791189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_19
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 108
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d464eef929fe9a3b0800000000000000
+      internalID: -5500602056828893619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_20
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 110
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaecb1deb7af9ab0800000000000000
+      internalID: -4999092623353517318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_21
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 109
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03d4fb5f7f76a0e0800000000000000
+      internalID: -2258977978099379446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_22
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bda8e9c71a285710800000000000000
+      internalID: 1682140742482963889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_23
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d056cbce39314c40800000000000000
+      internalID: 5494735962238243027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_24
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 109
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a071e17ffd0d9550800000000000000
+      internalID: 6169102455345868965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_25
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 111
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eeecae11bd1f0a0800000000000000
+      internalID: -6849452688253456817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_26
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 74
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc2cd6a20374b2d0800000000000000
+      internalID: -3263857374710190881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 75
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14f0751c8a120750800000000000000
+      internalID: 6269602820210619423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 74
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e256c185ea8b6450800000000000000
+      internalID: 6083108440023388897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 74
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea9bc63c2469bfe0800000000000000
+      internalID: -1172796086892651806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_30
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 74
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a97df7850bb1000800000000000000
+      internalID: 7793718519634577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_31
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 74
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a1fb0a41d1fa8f0800000000000000
+      internalID: -527170656945628627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_32
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 74
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae8dfbce6b37a820800000000000000
+      internalID: 2929375429682630311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_33
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 74
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2592309c47f52da80800000000000000
+      internalID: -8443581396172986030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_34
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 71
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40992e25f957932c0800000000000000
+      internalID: -4451397429528192764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_35
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 89
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260959cdd2a495b50800000000000000
+      internalID: 6582373891213463650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_36
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 73
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646785c2cc203ea70800000000000000
+      internalID: 8854924368281105990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_37
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 42
+        width: 68
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bca47f1b3ea26f0800000000000000
+      internalID: -708503637859841217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_38
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49e025fe7137b6d0800000000000000
+      internalID: -2974854607506708148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_39
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 41
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861beeae0a4608360800000000000000
+      internalID: 7169841249072886120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_40
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 61
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382568d1296ca8040800000000000000
+      internalID: 4650747896076325507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_41
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 61
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea8f9295582b5770800000000000000
+      internalID: 8600512261391354605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_42
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 39
+        width: 69
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b4a8ed49790b9f0800000000000000
+      internalID: -454696896719860978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_43
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572e8ba2bf8a315b0800000000000000
+      internalID: -5398785731580075403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_44
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 61
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2df36f0fcd7771e0800000000000000
+      internalID: -2200151564677284562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_45
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 41
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28976f4ec83483f20800000000000000
+      internalID: 3402543790894250370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_46
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 61
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee42e4bf6cccd5f70800000000000000
+      internalID: 9177716770642732270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_47
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 34
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fe22fce64f606f0800000000000000
+      internalID: -718618333760262327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_48
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4b6844f6a9d6240800000000000000
+      internalID: 4786651781646431458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_49
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 42
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d9d39a2b8a7b0b0800000000000000
+      internalID: -5712912116999152359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_50
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 34
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659cf9274db8d0ce0800000000000000
+      internalID: -1437338961488918186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_51
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd29e4c32d837c000800000000000000
+      internalID: 56075995971490527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_52
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab08fac58aa48e380800000000000000
+      internalID: -8941814973174153030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_53
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bd6bd66e9fb3770800000000000000
+      internalID: 8591735482217847554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_54
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 34
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616755d663d341700800000000000000
+      internalID: 510099961771554326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_55
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 9
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caac740b8bd2d9df0800000000000000
+      internalID: -171930939515483476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_56
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 4
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bdf761b20dac450800000000000000
+      internalID: 6109924727961148284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_57
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 0
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ef2c182d0d92cc0800000000000000
+      internalID: -3735224813388366233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_58
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 4
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8788760da04e7f0800000000000000
+      internalID: -584330161444849468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_59
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860bd113e1499ed20800000000000000
+      internalID: 3308338258674298984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_60
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ef463246a5a4840800000000000000
+      internalID: 5209075305144450580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80833e9ef8a9d794f9fac2c81ea33abc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_10: 91941981447553137
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_11: 2285039922380905692
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_12: 8811982895797553958
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_13: 639467372310931322
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_14: -2120498878678234985
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_15: 6660329443087798614
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_16: 8741153446318295514
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_17: 1778756295660544892
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_18: 6493781955781791189
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_19: -5500602056828893619
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_2: 1391157435947199917
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_20: -4999092623353517318
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_21: -2258977978099379446
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_22: 1682140742482963889
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_23: 5494735962238243027
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_24: 6169102455345868965
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_25: -6849452688253456817
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_26: -3263857374710190881
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_27: 6269602820210619423
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_28: 6083108440023388897
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_29: -1172796086892651806
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_3: -2135315649523258362
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_30: 7793718519634577
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_31: -527170656945628627
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_32: 2929375429682630311
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_33: -8443581396172986030
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_34: -4451397429528192764
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_35: 6582373891213463650
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_36: 8854924368281105990
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_37: -708503637859841217
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_38: -2974854607506708148
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_39: 7169841249072886120
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_4: -2778900813119144983
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_40: 4650747896076325507
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_41: 8600512261391354605
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_42: -454696896719860978
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_43: -5398785731580075403
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_44: -2200151564677284562
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_45: 3402543790894250370
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_46: 9177716770642732270
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_47: -718618333760262327
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_48: 4786651781646431458
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_49: -5712912116999152359
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_5: 4444626086625660470
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_50: -1437338961488918186
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_51: 56075995971490527
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_52: -8941814973174153030
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_53: 8591735482217847554
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_54: 510099961771554326
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_55: -171930939515483476
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_56: 6109924727961148284
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_57: -3735224813388366233
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_58: -584330161444849468
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_59: 3308338258674298984
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_6: 1233181583334029525
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_60: 5209075305144450580
+      Arcade - Baraduke - Miscellaneous - Projectiles & Explosions (1)_7: -916955956773833901
+      PlayerBullet1: -4398067711423523727
+      PlayerBullet2: 4304866916243303093
+      PlayerBullet3: 6565113705101293931
+      PlayerBullet4: 328643047838594032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
